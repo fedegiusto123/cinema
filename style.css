@@ -1,9 +1,8 @@
-
 /* LORENZO: sfondo e impostazioni generali */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    background: linear-gradient(135deg, #141e30, #243b55);
     text-align: center;
     color: white;
 }
@@ -33,7 +32,7 @@ main {
 }
 
 .card h2 {
-    color: #ff5277;
+    color: #243b55;
 }
 
 /* KEVIN: disposizione dei pulsanti */
