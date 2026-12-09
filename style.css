@@ -56,6 +56,7 @@ button:hover {
     transform: scale(1.15);
 }
 
+
 .pass {
     color: #ff4757;
 }
@@ -68,4 +69,4 @@ button:hover {
 #messaggio {
     margin-top: 25px;
     font-size: 20px;
-}
+} 
